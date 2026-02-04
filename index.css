@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #000;
+}
+
+.game {
+    width: 100vw;
+    height: 80vh;
+    max-width: 450px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #1e2327;
+}
+
+.hand {
+    width: 100%;
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    
+}
+.symbol{
+    width: 100%;
+    height: 50%;
+    display: flex;
+    justify-content: space-around;
+    font-size: 80px;
+}
+.heading{
+    height: 50%;
+    width: 100%;
+    display: flex;
+    font-size: 30px;
+    justify-content: space-around;
+    align-items: center;
+}
+.h-he{
+    background-color: transparent;
+    box-shadow: 2px 2px 10px rgba(20, 14, 14, 0.94);
+    padding: 10px;
+    color: white;
+}
+
+
+.choices {
+    width: 100%;
+    height: 25%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.choice {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: aliceblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    color: aqua;
+    background-color: transparent;
+    box-shadow: 2px 5px 10px rgba(0, 0, 0, 0.8), -2px -5px 10px rgba(0, 0, 0, 0.8);
+    transition: all 0.5s;
+    cursor: pointer;
+}
+
+.choice:hover {
+    box-shadow: 2px 2px 10px rgba(59, 135, 197, 0.8), -2px -2px 10px rgba(187, 71, 205, 0.8)
+}
+
+.result {
+    margin-top: 5%;
+    width: 70%;
+    border-radius: 10px;
+    /* box-shadow: inset -2px -2px 10px rgba(43, 251, 40, 0.8),1px -1px 10px rgba(43, 251, 40, 0.8); */
+    height: 10%;
+    background: #000;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.win {
+    box-shadow: inset 2px 2px 20px rgba(43, 251, 40, 0.8),
+        inset -2px -2px 20px rgba(43, 251, 40, 0.8);
+    color: rgba(232, 238, 235, 0.889);
+}
+
+.lose {
+    box-shadow: inset 2px 2px 20px rgba(231, 76, 60, 0.45),
+     -2px -2px 20px rgba(255, 82, 82, 0.4);
+    color:  rgba(240, 240, 233, 0.933);
+}
+
+.draw {
+    box-shadow: inset 2px 2px 20px rgba(255, 193, 7, 0.5), -2px -2px 20px rgba(158, 158, 158, 0.45);
+    color: rgba(20, 14, 14, 0.94);
+}
+.wait{
+    background: #000;
+    color: white;
+}
+
+@keyframes shake {
+    0%,50% ,100%{
+        transform: translateY(0px);
+        
+    }
+    25%{
+        transform: translateY(20px);
+    }
+    75%{
+        transform: translatey(-20px);
+    }
+}
